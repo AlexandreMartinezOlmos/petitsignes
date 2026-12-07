@@ -37,7 +37,7 @@
     "@astrojs/react": "^7.1.9",
     "@fontsource-variable/nunito-sans": "^5.3.0",
     "@nanostores/react": "^2.0.1",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "fuse.js": "^7.5.0",
     "nanostores": "^1.5.5",
     "react": "^19.3.1",
